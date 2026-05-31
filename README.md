@@ -32,7 +32,7 @@ The generated health prediction is automatically stored in the Remarks field.
 - Future Date Restriction
 
 ### AI Health Prediction
-- Groq AI API Integration
+- Groq API Integration
 - Automatic Health Risk Analysis
 - AI Generated Health Remarks
 - Low Risk Prediction
@@ -89,7 +89,7 @@ health_prediction_app/
 
 ---
 
-## 🤖 AI Prediction Process
+## 🤖 Prediction Process
 
 The application sends the following patient blood test values to the Groq AI API:
 
