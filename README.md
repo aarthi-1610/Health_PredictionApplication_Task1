@@ -138,6 +138,15 @@ The generated prediction is automatically saved in the Remarks field.
 
 ---
 
+## ⚙️ Environment Setup
+
+This project uses Groq API for AI predictions.
+
+1. Create a `.env` file in the project root folder:
+GROQ_API_KEY=your_groq_api_key_here
+2. Get your free API key from: https://console.groq.com
+3. Replace `your_groq_api_key_here` with your actual key.
+
 ## ⚙️ Installation
 
 ### Install Dependencies
